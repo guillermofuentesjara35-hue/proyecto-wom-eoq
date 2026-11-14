@@ -1,0 +1,23 @@
+{
+  "semilla": 20261113,
+  "dias_operacion": 260,
+  "costo_por_pedido_clp": 8500.0,
+  "tasa_mantenimiento_anual": 0.2,
+  "plazo_dias_habiles": 7,
+  "nivel_servicio_ciclo_nominal": 0.95,
+  "iva_modelado": 0.19,
+  "tasas_diarias_sinteticas": {
+    "5": 2.0,
+    "6": 2.0,
+    "16": 2.0,
+    "17": 1.5,
+    "18": 2.0,
+    "19": 1.5,
+    "48": 0.5,
+    "50": 0.8,
+    "58": 5.0,
+    "59": 5.0
+  },
+  "origen_demanda": "SIMULADO",
+  "descuentos": "HIPOTETICOS, no confirmados con proveedores"
+}
