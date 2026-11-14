@@ -43,3 +43,45 @@ Después de guardar, revisa la fila en **Historial de consultas**. El archivo lo
 Los precios son referenciales en pesos chilenos. La demanda diaria es simulada y los descuentos por volumen son hipotéticos. El costo anual modelado suma compras, emisión de pedidos y mantenimiento del inventario. Para el artículo 58, la referencia cuesta 1.366.585,00 CLP y el EOQ sin descuento cuesta 1.312.265,89 CLP. La diferencia de 54.319,11 CLP corresponde al escenario simulado.
 
 Las consultas registran cantidades ingresadas manualmente. La operación de guardado escribe el historial. La gestión de órdenes de compra y movimientos de bodega queda fuera del alcance del prototipo.
+
+
+## Modelos de consumo alto
+
+El proyecto estima si el consumo acumulado de un artículo durante los
+próximos cinco días hábiles superará su umbral histórico. Ese umbral
+corresponde al percentil 75 del artículo, calculado con los datos de
+entrenamiento. Los experimentos utilizan demanda simulada de 10 artículos.
+
+| Notebook | Experimento |
+|---|---|
+| `WOM_ML_consumo_alto.ipynb` | Compara regresión logística, árbol de decisión y Naive Bayes con una regla de persistencia. |
+| `WOM_DL_consumo_alto.ipynb` | Compara redes densas, convolucionales y recurrentes. Evalúa el refinamiento de la RNN de 8 a 16 unidades. |
+| `WOM_ML_balanceo.ipynb` | Compara tres estrategias de balanceo, explica una predicción y exporta los resultados del período de prueba. |
+
+### Reproducir las alertas en Windows
+
+1. Desde la terminal de `Proyecto_WOM`, instala la dependencia adicional con
+   `.\.venv\Scripts\python.exe -m pip install scikit-learn`.
+2. Ejecuta `WOM_optimizacion_EOQ.ipynb` para generar el archivo
+   `resultados_eoq_wom/demanda_SIMULADA.csv`.
+3. Abre `WOM_ML_balanceo.ipynb`, selecciona el kernel `.venv` y pulsa
+   **Ejecutar todo**. La última celda de exportación genera
+   `resultados_eoq_wom/predicciones_ML_SIMULADAS.csv`.
+4. Ejecuta `.\.venv\Scripts\python.exe -m streamlit run app.py`
+   y abre la pestaña **Alertas de consumo**.
+
+### Interpretar la pestaña «Alertas de consumo»
+
+La pestaña presenta una evaluación histórica de Naive Bayes sin balanceo.
+Permite filtrar por artículo, fecha y resultado. El umbral de probabilidad
+para emitir una alerta es 0,15, seleccionado en validación.
+
+En las 470 decisiones de prueba, el modelo emitió 403 alertas:
+64 acertadas y 339 falsas. De los 69 casos de consumo alto, detectó
+64 y omitió 5. Su precisión fue del 15,9 % y su recall del 92,8 %.
+
+Para examinar una decisión, selecciona el artículo 6 y la fecha
+02-09-2026. La probabilidad estimada fue del 18,95 %, suficiente para
+emitir una alerta. El consumo posterior fue de 8 unidades y el umbral
+de consumo alto del artículo era de 13 unidades. El caso quedó
+registrado como falsa alerta.

@@ -1,0 +1,471 @@
+﻿fecha_decision,id,ritmo_5,ritmo_20,umbral_consumo_unidades,consumo_observado_5_dias,consumo_alto_observado,probabilidad_consumo_alto,umbral_alerta,alerta_emitida,resultado,modelo,origen
+2026-09-02,5,0.5555555555555556,0.5972222222222222,13.0,15.0,1,0.1950458077240062,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-02,6,0.6111111111111112,0.513888888888889,13.0,8.0,0,0.1895234893298562,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-02,16,0.7058823529411765,0.4705882352941177,12.0,8.0,0,0.1943106469192102,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-02,17,0.43749999999999994,0.5937499999999999,11.0,11.0,0,0.18363519386071792,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-02,18,0.7647058823529412,0.676470588235294,12.0,9.0,0,0.23176632933277103,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-02,19,0.9285714285714287,0.5892857142857143,9.0,8.0,0,0.24069974004158853,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-02,48,0.3333333333333333,0.25,4.0,5.0,1,0.14147925352204127,0.15000000000000002,0,Caso alto omitido,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-02,50,0.18181818181818182,0.2954545454545454,6.0,9.0,1,0.13624090795556645,0.15000000000000002,0,Caso alto omitido,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-02,58,0.8857142857142858,0.8071428571428572,30.0,31.0,1,0.2750932375749195,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-02,59,0.6666666666666667,0.8106060606060606,28.0,23.0,0,0.24392802518438816,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-03,5,0.5,0.5833333333333334,13.0,14.0,1,0.18779048251754932,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-03,6,0.4444444444444445,0.513888888888889,13.0,11.0,0,0.17413890442077765,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-03,16,0.6470588235294118,0.4264705882352941,12.0,11.0,0,0.18282218510202022,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-03,17,0.625,0.609375,11.0,8.0,0,0.20406924505145876,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-03,18,0.7058823529411765,0.676470588235294,12.0,8.0,0,0.22415103641071832,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-03,19,0.8571428571428572,0.5892857142857143,9.0,10.0,1,0.23012188998162955,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-03,48,0.4444444444444445,0.2777777777777778,4.0,4.0,0,0.15110163970885834,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-03,50,0.36363636363636365,0.3181818181818181,6.0,8.0,1,0.14865629827929547,0.15000000000000002,0,Caso alto omitido,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-03,58,0.9714285714285714,0.8285714285714285,30.0,33.0,1,0.2945879256664677,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-03,59,0.7272727272727273,0.8030303030303031,28.0,25.0,0,0.2504529360475225,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-04,5,0.6111111111111112,0.6111111111111112,13.0,14.0,1,0.20281563090013527,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-04,6,0.5,0.5416666666666666,13.0,13.0,0,0.182340687978827,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-04,16,0.6470588235294118,0.4117647058823529,12.0,11.0,0,0.1812053899741969,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-04,17,0.5,0.6406249999999999,11.0,10.0,0,0.19588810236707194,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-04,18,0.7058823529411765,0.6176470588235294,12.0,9.0,0,0.2146491794523568,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-04,19,0.9285714285714287,0.6071428571428572,9.0,10.0,1,0.2436472477030046,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-04,48,0.4444444444444445,0.3055555555555556,4.0,3.0,0,0.15333809965017825,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-04,50,0.45454545454545453,0.36363636363636365,6.0,6.0,0,0.15917948173616403,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-04,58,1.0285714285714287,0.8357142857142856,30.0,28.0,0,0.30685392707382836,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-04,59,0.6666666666666667,0.7727272727272727,28.0,30.0,1,0.23650868189288982,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-07,5,0.5555555555555556,0.625,13.0,12.0,0,0.1990494756441863,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-07,6,0.7222222222222222,0.5555555555555556,13.0,11.0,0,0.2074288219456715,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-07,16,0.5882352941176471,0.4117647058823529,12.0,15.0,1,0.1754266652623033,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-07,17,0.5625,0.6406249999999999,11.0,9.0,0,0.20209111504713148,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-07,18,0.6470588235294118,0.6470588235294118,12.0,10.0,0,0.21229805873381788,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-07,19,0.9285714285714287,0.6428571428571429,9.0,9.0,0,0.2497763584898596,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-07,48,0.5555555555555556,0.3333333333333333,4.0,2.0,0,0.1647413737865901,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-07,50,0.45454545454545453,0.36363636363636365,6.0,9.0,1,0.15917948173616403,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-07,58,1.1428571428571428,0.8285714285714285,30.0,24.0,0,0.32815248760788585,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-07,59,0.6060606060606061,0.7651515151515151,28.0,36.0,1,0.22773259200291138,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-08,5,0.7222222222222222,0.6388888888888888,13.0,9.0,0,0.22000817657661562,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-08,6,0.5555555555555556,0.5694444444444444,13.0,12.0,0,0.1912106725553381,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-08,16,0.6470588235294118,0.5147058823529412,12.0,10.0,0,0.19339417462255132,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-08,17,0.6875,0.5937499999999999,11.0,7.0,0,0.20884370823998563,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-08,18,0.4117647058823529,0.6617647058823529,12.0,12.0,0,0.1910133718365788,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-08,19,0.7142857142857143,0.6964285714285715,9.0,5.0,0,0.2286340213694735,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-08,48,0.6666666666666666,0.3333333333333333,4.0,2.0,0,0.17519268123845033,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-08,50,0.45454545454545453,0.3409090909090909,6.0,9.0,1,0.1571268157577518,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-08,58,1.1142857142857143,0.8285714285714285,30.0,24.0,0,0.32217565953058874,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-08,59,0.5151515151515151,0.7651515151515151,28.0,35.0,1,0.2176786697619397,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-09,5,0.8333333333333333,0.625,13.0,7.0,0,0.2325122395645935,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-09,6,0.4444444444444445,0.5277777777777778,13.0,16.0,1,0.17580270398405123,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-09,16,0.4705882352941177,0.5294117647058824,12.0,10.0,0,0.17821804248033168,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-09,17,0.6875,0.578125,11.0,7.0,0,0.20655950195565353,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-09,18,0.5294117647058824,0.676470588235294,12.0,12.0,0,0.20424577248012982,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-09,19,0.5714285714285715,0.6607142857142858,9.0,5.0,0,0.20611176557940553,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-09,48,0.5555555555555556,0.3611111111111111,4.0,1.0,0,0.1673331163827708,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-09,50,0.8181818181818181,0.40909090909090906,6.0,5.0,0,0.20028365776624327,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-09,58,0.8857142857142858,0.7928571428571428,30.0,23.0,0,0.27202512370578436,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-09,59,0.6969696969696969,0.7727272727272727,28.0,38.0,1,0.24039385779949118,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-10,5,0.7777777777777777,0.625,13.0,7.0,0,0.22492204872133761,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-10,6,0.6111111111111112,0.5833333333333334,13.0,13.0,0,0.19881023019635533,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-10,16,0.6470588235294118,0.5588235294117647,12.0,8.0,0,0.1992702091038638,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-10,17,0.5,0.5625,11.0,7.0,0,0.18502066889516114,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-10,18,0.4705882352941177,0.6911764705882354,12.0,12.0,0,0.20081301622583844,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-10,19,0.7142857142857143,0.6428571428571429,9.0,4.0,0,0.2196578806260348,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-10,48,0.4444444444444445,0.3611111111111111,4.0,1.0,0,0.15816907157618615,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-10,50,0.7272727272727273,0.43181818181818177,6.0,5.0,0,0.19209208048357376,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-10,58,0.9428571428571428,0.8142857142857143,30.0,17.0,0,0.28629520105818834,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-10,59,0.7575757575757576,0.7500000000000001,28.0,41.0,1,0.2441650065213355,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-11,5,0.7777777777777777,0.625,13.0,5.0,0,0.22492204872133761,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-11,6,0.7222222222222222,0.6111111111111112,13.0,14.0,1,0.215637824098146,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-11,16,0.6470588235294118,0.5441176470588236,12.0,10.0,0,0.19726598176071358,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-11,17,0.625,0.609375,11.0,5.0,0,0.20406924505145876,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-11,18,0.5294117647058824,0.7205882352941178,12.0,13.0,1,0.21143290609624427,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-11,19,0.7142857142857143,0.625,9.0,4.0,0,0.21682001038834736,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-11,48,0.3333333333333333,0.3611111111111111,4.0,1.0,0,0.15028742261202443,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-11,50,0.5454545454545454,0.40909090909090906,6.0,8.0,1,0.1712092447633067,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-11,58,0.7999999999999999,0.7785714285714286,30.0,18.0,0,0.25582419207908763,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-11,59,0.9090909090909092,0.7424242424242425,28.0,41.0,1,0.2653945974563674,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-14,5,0.6666666666666666,0.5972222222222222,13.0,6.0,0,0.20694332325865686,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-14,6,0.6111111111111112,0.5694444444444444,13.0,14.0,1,0.19687106199095122,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-14,16,0.8823529411764706,0.5735294117647058,12.0,10.0,0,0.231273504422388,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-14,17,0.5625,0.609375,11.0,8.0,0,0.19747767640780434,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-14,18,0.5882352941176471,0.7352941176470589,12.0,11.0,0,0.22031333703377112,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-14,19,0.6428571428571429,0.6428571428571429,9.0,5.0,0,0.21115708177346237,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-14,48,0.22222222222222224,0.3611111111111111,4.0,1.0,0,0.14357013699213764,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-14,50,0.8181818181818181,0.45454545454545453,6.0,5.0,0,0.20579875544695947,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-14,58,0.6857142857142857,0.7642857142857142,30.0,15.0,0,0.23732312663273558,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-14,59,1.090909090909091,0.787878787878788,28.0,36.0,1,0.30788623843014673,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-15,5,0.5,0.5972222222222222,13.0,7.0,0,0.1896879750227851,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-15,6,0.6666666666666666,0.5972222222222222,13.0,14.0,1,0.20694332325865686,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-15,16,0.5882352941176471,0.6029411764705882,12.0,9.0,0,0.19919828453945265,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-15,17,0.43749999999999994,0.5625,11.0,8.0,0,0.1795422159061465,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-15,18,0.7058823529411765,0.7352941176470589,12.0,8.0,0,0.23450598219558516,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-15,19,0.35714285714285715,0.625,9.0,7.0,0,0.18129885125335995,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-15,48,0.22222222222222224,0.38888888888888884,4.0,0.0,0,0.14597341078487633,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-15,50,0.8181818181818181,0.47727272727272724,6.0,7.0,1,0.20871316434199497,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-15,58,0.6857142857142857,0.7714285714285715,30.0,24.0,0,0.2386857124988826,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-15,59,1.0606060606060606,0.787878787878788,28.0,36.0,1,0.3019512934955728,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-16,5,0.38888888888888884,0.5972222222222222,13.0,9.0,0,0.18006759314350668,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-16,6,0.888888888888889,0.6388888888888888,13.0,12.0,0,0.2429582885132042,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-16,16,0.5882352941176471,0.6176470588235294,12.0,9.0,0,0.20134220631386393,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-16,17,0.43749999999999994,0.578125,11.0,8.0,0,0.18156342878601026,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-16,18,0.7058823529411765,0.7352941176470589,12.0,10.0,0,0.23450598219558516,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-16,19,0.35714285714285715,0.625,9.0,8.0,0,0.18129885125335995,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-16,48,0.11111111111111112,0.38888888888888884,4.0,0.0,0,0.14023923367654176,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-16,50,0.45454545454545453,0.47727272727272724,6.0,7.0,1,0.1707536328773568,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-16,58,0.6571428571428571,0.7642857142857142,30.0,32.0,1,0.23372062217770428,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-16,59,1.1515151515151516,0.8257575757575758,28.0,27.0,0,0.3293073420328444,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-17,5,0.38888888888888884,0.5694444444444444,13.0,9.0,0,0.17646240751308867,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-17,6,0.7222222222222222,0.6388888888888888,13.0,13.0,0,0.22000817657661562,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-17,16,0.4705882352941177,0.5882352941176471,12.0,9.0,0,0.18578352766076223,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-17,17,0.43749999999999994,0.5937499999999999,11.0,7.0,0,0.18363519386071792,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-17,18,0.7058823529411765,0.7058823529411765,12.0,14.0,1,0.2292187631350755,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-17,19,0.28571428571428575,0.6071428571428572,9.0,8.0,0,0.1736319138932371,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-17,48,0.11111111111111112,0.3333333333333333,4.0,0.0,0,0.13570476067587267,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-17,50,0.45454545454545453,0.47727272727272724,6.0,9.0,1,0.1707536328773568,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-17,58,0.4857142857142857,0.7785714285714286,30.0,30.0,0,0.21705527034413039,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-17,59,1.2424242424242424,0.8409090909090909,28.0,28.0,0,0.3533418555063812,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-18,5,0.2777777777777778,0.5416666666666666,13.0,10.0,0,0.16500683244908296,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-18,6,0.7777777777777777,0.6805555555555556,13.0,11.0,0,0.23424063116514696,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-18,16,0.5882352941176471,0.5588235294117647,12.0,12.0,0,0.19305121772172987,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-18,17,0.3125,0.5937499999999999,11.0,5.0,0,0.17379919056249038,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-18,18,0.7647058823529412,0.7205882352941178,12.0,12.0,0,0.23963025075465577,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-18,19,0.28571428571428575,0.5892857142857143,9.0,9.0,0,0.17133953682697287,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-18,48,0.11111111111111112,0.2777777777777778,4.0,0.0,0,0.13161120392580108,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-18,50,0.7272727272727273,0.5454545454545454,6.0,6.0,0,0.20661362108670808,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-18,58,0.5142857142857143,0.7785714285714286,30.0,31.0,1,0.22000920765571466,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-18,59,1.2424242424242424,0.8484848484848485,28.0,28.0,0,0.35528455289532634,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-21,5,0.3333333333333333,0.513888888888889,13.0,10.0,0,0.16561802940457257,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-21,6,0.7777777777777777,0.6805555555555556,13.0,10.0,0,0.23424063116514696,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-21,16,0.5882352941176471,0.6176470588235294,12.0,10.0,0,0.20134220631386393,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-21,17,0.5,0.5625,11.0,2.0,0,0.18502066889516114,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-21,18,0.6470588235294118,0.6911764705882354,12.0,13.0,1,0.21949047403632957,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-21,19,0.35714285714285715,0.5714285714285715,9.0,8.0,0,0.17425672950533777,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-21,48,0.11111111111111112,0.25,4.0,0.0,0,0.12972137622460597,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-21,50,0.45454545454545453,0.5,6.0,8.0,1,0.17334654258813542,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-21,58,0.42857142857142855,0.7571428571428571,30.0,35.0,1,0.20772574075126007,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-21,59,1.090909090909091,0.8636363636363638,28.0,33.0,1,0.3259869708332997,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-22,5,0.38888888888888884,0.5416666666666666,13.0,8.0,0,0.17301337533604177,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-22,6,0.7777777777777777,0.6666666666666666,13.0,10.0,0,0.2318397872621925,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-22,16,0.5294117647058824,0.6323529411764706,12.0,10.0,0,0.19751895019631982,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-22,17,0.5,0.546875,11.0,2.0,0,0.1830023753841922,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-22,18,0.4705882352941177,0.6470588235294118,12.0,16.0,1,0.19408044874346533,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-22,19,0.5,0.5892857142857143,9.0,8.0,0,0.18859865269621828,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-22,48,0.0,0.25,4.0,0.0,0,0.12527947192680008,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-22,50,0.6363636363636362,0.5454545454545454,6.0,5.0,0,0.19628987747959553,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-22,58,0.6857142857142857,0.7928571428571428,30.0,27.0,0,0.24285618974333578,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-22,59,1.090909090909091,0.8712121212121212,28.0,34.0,1,0.32788962075677,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-23,5,0.5,0.5694444444444444,13.0,7.0,0,0.18593385513733446,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-23,6,0.6666666666666666,0.6527777777777778,13.0,9.0,0,0.21548980634333612,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-23,16,0.5294117647058824,0.5735294117647058,12.0,9.0,0,0.18922877046845846,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-23,17,0.5,0.5156249999999999,11.0,2.0,0,0.17911389037680378,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-23,18,0.5882352941176471,0.6470588235294118,12.0,15.0,1,0.20577697004243645,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-23,19,0.5714285714285715,0.6071428571428572,9.0,7.0,0,0.19806608340497514,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-23,48,0.0,0.25,4.0,1.0,0,0.12527947192680008,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-23,50,0.6363636363636362,0.5227272727272726,6.0,6.0,0,0.19328927979443805,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-23,58,0.9142857142857144,0.8357142857142856,30.0,27.0,0,0.2862063119653134,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-23,59,0.8181818181818182,0.8333333333333334,28.0,36.0,1,0.2700848057785293,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-24,5,0.5,0.5416666666666666,13.0,6.0,0,0.182340687978827,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-24,6,0.7222222222222222,0.625,13.0,8.0,0,0.21780032416680162,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-24,16,0.5294117647058824,0.5735294117647058,12.0,9.0,0,0.18922877046845846,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-24,17,0.43749999999999994,0.5,11.0,5.0,0,0.17194527124923314,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-24,18,0.8235294117647058,0.676470588235294,12.0,16.0,1,0.23990954738083015,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-24,19,0.5714285714285715,0.6071428571428572,9.0,8.0,0,0.19806608340497514,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-24,48,0.0,0.25,4.0,1.0,0,0.12527947192680008,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-24,50,0.8181818181818181,0.5909090909090908,6.0,3.0,0,0.22495090552068955,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-24,58,0.8571428571428571,0.8142857142857143,30.0,26.0,0,0.2720362096031943,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-24,59,0.8484848484848485,0.893939393939394,28.0,33.0,1,0.28878547636937246,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-25,5,0.5555555555555556,0.5555555555555556,13.0,6.0,0,0.18935472233160916,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-25,6,0.6111111111111112,0.6527777777777778,13.0,5.0,0,0.20915096831216556,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-25,16,0.7058823529411765,0.6470588235294118,12.0,8.0,0,0.21929656294881442,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-25,17,0.3125,0.43749999999999994,11.0,7.0,0,0.15605609384868546,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-25,18,0.7058823529411765,0.676470588235294,12.0,17.0,1,0.22415103641071832,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-25,19,0.6428571428571429,0.6428571428571429,9.0,8.0,0,0.21115708177346237,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-25,48,0.0,0.22222222222222224,4.0,1.0,0,0.12354270207899956,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-25,50,0.5454545454545454,0.5681818181818181,6.0,4.0,0,0.19005351216667216,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-25,58,0.8857142857142858,0.8071428571428572,30.0,27.0,0,0.2750932375749195,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-25,59,0.8484848484848485,0.9166666666666667,28.0,31.0,1,0.2943028403558146,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-28,5,0.5555555555555556,0.5277777777777778,13.0,9.0,0,0.18576296566062317,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-28,6,0.5555555555555556,0.6666666666666666,13.0,9.0,0,0.20538233086869914,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-28,16,0.5882352941176471,0.6617647058823529,12.0,9.0,0,0.20806936753787053,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-28,17,0.125,0.43749999999999994,11.0,9.0,0,0.1452696206877253,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-28,18,0.7647058823529412,0.6617647058823529,12.0,18.0,1,0.2292540984125728,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-28,19,0.5714285714285715,0.625,9.0,10.0,1,0.2006754286597868,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-28,48,0.0,0.22222222222222224,4.0,1.0,0,0.12354270207899956,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-28,50,0.7272727272727273,0.6136363636363636,6.0,3.0,0,0.21665256025435733,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-28,58,1.0,0.8142857142857143,30.0,26.0,0,0.29651684057340644,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-28,59,1.0,0.946969696969697,28.0,26.0,0,0.3293936745556199,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-29,5,0.4444444444444445,0.513888888888889,13.0,10.0,0,0.17413890442077765,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-29,6,0.5555555555555556,0.6388888888888888,13.0,9.0,0,0.20111612197480916,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-29,16,0.5882352941176471,0.5882352941176471,12.0,11.0,0,0.19710231403933332,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-29,17,0.125,0.43749999999999994,11.0,9.0,0,0.1452696206877253,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-29,18,0.9411764705882354,0.6323529411764706,12.0,17.0,1,0.2499349443232021,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-29,19,0.5714285714285715,0.5357142857142857,9.0,10.0,1,0.18832228713787055,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-29,48,0.0,0.22222222222222224,4.0,1.0,0,0.12354270207899956,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-29,50,0.45454545454545453,0.5909090909090908,6.0,6.0,0,0.18472758526513172,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-29,58,0.7714285714285715,0.8142857142857143,30.0,25.0,0,0.259010174419912,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-29,59,1.0303030303030303,0.9242424242424242,28.0,28.0,0,0.3293173730759083,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-30,5,0.38888888888888884,0.5277777777777778,13.0,10.0,0,0.1713458689457629,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-30,6,0.5,0.625,13.0,10.0,0,0.19360811600912955,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-30,16,0.5294117647058824,0.5294117647058824,12.0,13.0,1,0.18349357636487237,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-30,17,0.125,0.43749999999999994,11.0,9.0,0,0.1452696206877253,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-30,18,0.8823529411764706,0.676470588235294,12.0,15.0,1,0.24860403491142827,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-30,19,0.5,0.5,9.0,13.0,1,0.17724199250046932,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-30,48,0.11111111111111112,0.19444444444444442,4.0,0.0,0,0.12624026421965676,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-30,50,0.5454545454545454,0.6136363636363636,6.0,5.0,0,0.19637931488749688,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-30,58,0.7714285714285715,0.8071428571428572,30.0,16.0,0,0.2575182109859402,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-09-30,59,1.090909090909091,0.9393939393939394,28.0,25.0,0,0.34578785126087025,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-01,5,0.3333333333333333,0.5,13.0,11.0,0,0.1640552081373121,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-01,6,0.4444444444444445,0.625,13.0,11.0,0,0.18854177646913012,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-01,16,0.5294117647058824,0.5441176470588236,12.0,12.0,0,0.1853608419429103,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-01,17,0.3125,0.421875,11.0,7.0,0,0.1545231216166303,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-01,18,0.9411764705882354,0.7352941176470589,12.0,10.0,0,0.2692454044849488,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-01,19,0.5714285714285715,0.5357142857142857,9.0,12.0,1,0.18832228713787055,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-01,48,0.11111111111111112,0.16666666666666666,4.0,1.0,0,0.12464331090627084,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-01,50,0.2727272727272727,0.5681818181818181,6.0,5.0,0,0.1678349238534096,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-01,58,0.7428571428571429,0.7571428571428571,30.0,21.0,0,0.24351454859669355,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-01,59,1.0,0.9621212121212122,28.0,21.0,0,0.33348841400304635,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-02,5,0.3333333333333333,0.4861111111111111,13.0,9.0,0,0.16252785710230813,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-02,6,0.2777777777777778,0.5972222222222222,13.0,12.0,0,0.17180242010547198,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-02,16,0.4705882352941177,0.6029411764705882,12.0,9.0,0,0.187787286430951,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-02,17,0.43749999999999994,0.421875,11.0,6.0,0,0.1634840772567563,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-02,18,1.0,0.75,12.0,10.0,0,0.28244121535169836,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-02,19,0.5714285714285715,0.5535714285714286,9.0,10.0,1,0.19065686840171966,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-02,48,0.11111111111111112,0.1388888888888889,4.0,2.0,0,0.12313856910197063,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-02,50,0.36363636363636365,0.5454545454545454,6.0,4.0,0,0.17153925148907395,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-02,58,0.7714285714285715,0.7428571428571429,30.0,23.0,0,0.24472630232215445,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-02,59,0.9393939393939394,0.9848484848484849,28.0,21.0,0,0.328099793862104,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-05,5,0.5,0.513888888888889,13.0,6.0,0,0.17890354924496862,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-05,6,0.5,0.6111111111111112,13.0,12.0,0,0.1916269706584015,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-05,16,0.5294117647058824,0.6470588235294118,12.0,6.0,0,0.1997114230739361,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-05,17,0.5625,0.43749999999999994,11.0,6.0,0,0.17578534050756361,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-05,18,1.0588235294117647,0.7647058823529412,12.0,9.0,0,0.29646160254055737,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-05,19,0.7142857142857143,0.5714285714285715,9.0,7.0,0,0.20874995449524872,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-05,48,0.11111111111111112,0.11111111111111112,4.0,3.0,0,0.1217235829107714,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-05,50,0.2727272727272727,0.5681818181818181,6.0,4.0,0,0.1678349238534096,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-05,58,0.7428571428571429,0.7142857142857143,30.0,20.0,0,0.23552935805375433,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-05,59,0.787878787878788,0.9924242424242424,28.0,22.0,0,0.30374106051342314,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-06,5,0.5555555555555556,0.4722222222222222,13.0,5.0,0,0.17904327880679913,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-06,6,0.5,0.625,13.0,12.0,0,0.19360811600912955,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-06,16,0.6470588235294118,0.5882352941176471,12.0,7.0,0,0.20341891058161302,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-06,17,0.5625,0.40625,11.0,9.0,0,0.17245585811164335,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-06,18,1.0,0.7794117647058824,12.0,7.0,0,0.28873600848357567,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-06,19,0.7142857142857143,0.5357142857142857,9.0,6.0,0,0.20372634297226896,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-06,48,0.11111111111111112,0.08333333333333333,4.0,3.0,0,0.12039604194999123,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-06,50,0.5454545454545454,0.6136363636363636,6.0,2.0,0,0.19637931488749688,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-06,58,0.7142857142857143,0.7142857142857143,30.0,23.0,0,0.23178484630062282,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-06,59,0.8484848484848485,1.0075757575757578,28.0,23.0,0,0.3179774122385436,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-07,5,0.5555555555555556,0.4583333333333333,13.0,6.0,0,0.17745660603061603,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-07,6,0.5555555555555556,0.6527777777777778,13.0,12.0,0,0.20322685188591005,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-07,16,0.7647058823529412,0.6029411764705882,12.0,5.0,0,0.21973040751108627,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-07,17,0.5625,0.40625,11.0,8.0,0,0.17245585811164335,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-07,18,0.8823529411764706,0.7647058823529412,12.0,5.0,0,0.26561041755771214,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-07,19,0.9285714285714287,0.5892857142857143,9.0,3.0,0,0.24069974004158853,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-07,48,0.0,0.05555555555555556,4.0,3.0,0,0.11502590150994776,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-07,50,0.45454545454545453,0.5227272727272726,6.0,3.0,0,0.17603779269142325,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-07,58,0.4571428571428572,0.7000000000000001,30.0,25.0,0,0.2009473744380185,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-07,59,0.7575757575757576,0.9545454545454546,28.0,30.0,1,0.2891924738046806,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-08,5,0.6111111111111112,0.4583333333333333,13.0,4.0,0,0.1828018612724138,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-08,6,0.6111111111111112,0.625,13.0,13.0,0,0.20488313293931792,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-08,16,0.7058823529411765,0.5588235294117647,12.0,5.0,0,0.20595153264023364,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-08,17,0.43749999999999994,0.40625,11.0,7.0,0,0.16192190776220597,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-08,18,0.5882352941176471,0.7647058823529412,12.0,6.0,0,0.22559101210496824,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-08,19,0.8571428571428572,0.5714285714285715,9.0,2.0,0,0.2273391697875582,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-08,48,0.11111111111111112,0.08333333333333333,4.0,2.0,0,0.12039604194999123,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-08,50,0.45454545454545453,0.5,6.0,3.0,0,0.17334654258813542,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-08,58,0.6,0.6714285714285715,30.0,22.0,0,0.21088794588049925,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-08,59,0.6363636363636365,0.9318181818181819,28.0,26.0,0,0.26631611260082083,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-09,5,0.5,0.41666666666666663,13.0,5.0,0,0.16803475412452384,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-09,6,0.6666666666666666,0.5833333333333334,13.0,13.0,0,0.2049168720515346,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-09,16,0.5294117647058824,0.5735294117647058,12.0,6.0,0,0.18922877046845846,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-09,17,0.37499999999999994,0.35937499999999994,11.0,6.0,0,0.15294635217519986,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-09,18,0.5882352941176471,0.7647058823529412,12.0,4.0,0,0.22559101210496824,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-09,19,0.7142857142857143,0.5535714285714286,9.0,2.0,0,0.20620337162146588,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-09,48,0.22222222222222224,0.11111111111111112,4.0,1.0,0,0.12681234905058042,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-09,50,0.36363636363636365,0.5,6.0,3.0,0,0.16623414334703845,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-09,58,0.6571428571428571,0.7071428571428572,30.0,19.0,0,0.22341490832411803,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-09,59,0.6363636363636365,0.9166666666666667,28.0,34.0,1,0.26280097726701795,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-12,5,0.3333333333333333,0.4305555555555556,13.0,6.0,0,0.15676192782452922,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-12,6,0.6666666666666666,0.625,13.0,11.0,0,0.2111271545542101,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-12,16,0.35294117647058826,0.5147058823529412,12.0,8.0,0,0.1671216277027273,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-12,17,0.37499999999999994,0.390625,11.0,4.0,0,0.15579694376013,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-12,18,0.5294117647058824,0.75,12.0,2.0,0,0.21649099258689808,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-12,19,0.5,0.5357142857142857,9.0,5.0,0,0.18159118820606496,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-12,48,0.3333333333333333,0.1388888888888889,4.0,0.0,0,0.1343919231961733,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-12,50,0.36363636363636365,0.45454545454545453,6.0,3.0,0,0.16131225937832022,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-12,58,0.5714285714285714,0.6857142857142857,30.0,25.0,0,0.21009478664868714,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-12,59,0.6666666666666667,0.8863636363636364,28.0,31.0,1,0.2599770053942521,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-13,5,0.2777777777777778,0.41666666666666663,13.0,9.0,0,0.15180836976058665,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-13,6,0.6666666666666666,0.625,13.0,10.0,0,0.2111271545542101,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-13,16,0.4117647058823529,0.5441176470588236,12.0,8.0,0,0.17512238267416036,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-13,17,0.5625,0.43749999999999994,11.0,2.0,0,0.17578534050756361,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-13,18,0.4117647058823529,0.7058823529411765,12.0,5.0,0,0.19775812629207018,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-13,19,0.4285714285714286,0.5535714285714286,9.0,5.0,0,0.17766698874401438,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-13,48,0.3333333333333333,0.11111111111111112,4.0,0.0,0,0.13286721880538835,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-13,50,0.18181818181818182,0.45454545454545453,6.0,3.0,0,0.14986024114371657,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-13,58,0.6571428571428571,0.7071428571428572,30.0,21.0,0,0.22341490832411803,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-13,59,0.6969696969696969,0.9166666666666667,28.0,29.0,1,0.2710744021632166,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-14,5,0.3333333333333333,0.4444444444444445,13.0,8.0,0,0.15815298512927103,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-14,6,0.6666666666666666,0.5972222222222222,13.0,12.0,0,0.20694332325865686,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-14,16,0.29411764705882354,0.5294117647058824,12.0,9.0,0,0.16467980351686187,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-14,17,0.5,0.421875,11.0,2.0,0,0.16857321534833322,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-14,18,0.29411764705882354,0.6617647058823529,12.0,5.0,0,0.18166806810324448,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-14,19,0.2142857142857143,0.5535714285714286,9.0,7.0,0,0.16235842900861036,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-14,48,0.3333333333333333,0.11111111111111112,4.0,0.0,0,0.13286721880538835,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-14,50,0.2727272727272727,0.47727272727272724,6.0,3.0,0,0.15754012153725447,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-14,58,0.7142857142857143,0.7142857142857143,30.0,20.0,0,0.23178484630062282,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-14,59,0.9090909090909092,0.893939393939394,28.0,22.0,0,0.2990362462963036,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-15,5,0.22222222222222224,0.41666666666666663,13.0,8.0,0,0.14849760420804403,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-15,6,0.7222222222222222,0.625,13.0,11.0,0,0.21780032416680162,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-15,16,0.29411764705882354,0.5147058823529412,12.0,10.0,0,0.16300570726784597,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-15,17,0.43749999999999994,0.40625,11.0,3.0,0,0.16192190776220597,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-15,18,0.35294117647058826,0.676470588235294,12.0,4.0,0,0.18830570300220834,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-15,19,0.14285714285714288,0.5357142857142857,9.0,7.0,0,0.15623408426195304,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-15,48,0.22222222222222224,0.11111111111111112,4.0,0.0,0,0.12681234905058042,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-15,50,0.2727272727272727,0.45454545454545453,6.0,4.0,0,0.15520012564690902,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-15,58,0.6285714285714287,0.7071428571428572,30.0,25.0,0,0.2200401765493757,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-15,59,0.787878787878788,0.8181818181818182,28.0,24.0,0,0.26224230902961737,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-16,5,0.2777777777777778,0.41666666666666663,13.0,12.0,0,0.15180836976058665,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-16,6,0.7222222222222222,0.5694444444444444,13.0,11.0,0,0.20941616026066553,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-16,16,0.35294117647058826,0.5147058823529412,12.0,9.0,0,0.1671216277027273,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-16,17,0.37499999999999994,0.37499999999999994,11.0,3.0,0,0.15435194915684333,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-16,18,0.23529411764705885,0.6323529411764706,12.0,6.0,0,0.1735345115931018,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-16,19,0.14285714285714288,0.5178571428571429,9.0,10.0,1,0.15427806708905972,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-16,48,0.11111111111111112,0.11111111111111112,4.0,0.0,0,0.1217235829107714,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-16,50,0.2727272727272727,0.3863636363636363,6.0,4.0,0,0.14870243070681502,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-16,58,0.5428571428571428,0.7142857142857143,30.0,24.0,0,0.21177742612591868,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-16,59,1.0303030303030303,0.8636363636363638,28.0,16.0,0,0.31391267053495026,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-19,5,0.3333333333333333,0.4305555555555556,13.0,10.0,0,0.15676192782452922,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-19,6,0.6111111111111112,0.5833333333333334,13.0,9.0,0,0.19881023019635533,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-19,16,0.4705882352941177,0.4852941176470588,12.0,10.0,0,0.17299557356468043,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-19,17,0.25,0.328125,11.0,3.0,0,0.14241937508920935,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-19,18,0.11764705882352942,0.6176470588235294,12.0,8.0,0,0.1645827187378126,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-19,19,0.35714285714285715,0.5357142857142857,9.0,7.0,0,0.16988498130109908,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-19,48,0.0,0.11111111111111112,4.0,1.0,0,0.11751855735168114,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-19,50,0.2727272727272727,0.40909090909090906,6.0,3.0,0,0.1507835572870941,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-19,58,0.7142857142857143,0.7571428571428571,30.0,22.0,0,0.23968288866527965,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-19,59,0.9393939393939394,0.8484848484848485,28.0,16.0,0,0.2934963336161034,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-20,5,0.5,0.4444444444444445,13.0,9.0,0,0.17096237369161138,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-20,6,0.5555555555555556,0.5694444444444444,13.0,9.0,0,0.1912106725553381,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-20,16,0.4705882352941177,0.5294117647058824,12.0,7.0,0,0.17821804248033168,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-20,17,0.125,0.34375,11.0,2.0,0,0.1371668955125673,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-20,18,0.29411764705882354,0.6617647058823529,12.0,7.0,0,0.18166806810324448,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-20,19,0.35714285714285715,0.5178571428571429,9.0,6.0,0,0.16779204440906645,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-20,48,0.0,0.11111111111111112,4.0,1.0,0,0.11751855735168114,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-20,50,0.2727272727272727,0.36363636363636365,6.0,3.0,0,0.14670316815240986,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-20,58,0.6,0.6857142857142857,30.0,26.0,0,0.21320707457276478,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-20,59,0.8787878787878788,0.8636363636363638,28.0,16.0,0,0.2866438692551712,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-21,5,0.4444444444444445,0.4305555555555556,13.0,8.0,0,0.16491722322402674,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-21,6,0.6666666666666666,0.5972222222222222,13.0,6.0,0,0.20694332325865686,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-21,16,0.5294117647058824,0.5294117647058824,12.0,10.0,0,0.18349357636487237,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-21,17,0.125,0.328125,11.0,4.0,0,0.13594418196332012,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-21,18,0.29411764705882354,0.5882352941176471,12.0,7.0,0,0.17179072139776116,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-21,19,0.5,0.5357142857142857,9.0,4.0,0,0.18159118820606496,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-21,48,0.0,0.11111111111111112,4.0,2.0,0,0.11751855735168114,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-21,50,0.2727272727272727,0.3863636363636363,6.0,2.0,0,0.14870243070681502,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-21,58,0.5714285714285714,0.6285714285714287,30.0,26.0,0,0.20120590318486828,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-21,59,0.6666666666666667,0.8560606060606062,28.0,14.0,0,0.2533589795925862,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-22,5,0.4444444444444445,0.40277777777777773,13.0,10.0,0,0.1621199774596939,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-22,6,0.6111111111111112,0.5972222222222222,13.0,4.0,0,0.20079154281994196,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-22,16,0.5882352941176471,0.5294117647058824,12.0,15.0,1,0.189183000340007,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-22,17,0.18749999999999997,0.34375,11.0,4.0,0,0.14026664573917014,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-22,18,0.23529411764705885,0.5294117647058824,12.0,8.0,0,0.16087080734781437,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-22,19,0.5,0.5178571428571429,9.0,4.0,0,0.1793851989157133,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-22,48,0.0,0.11111111111111112,4.0,2.0,0,0.11751855735168114,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-22,50,0.36363636363636365,0.3409090909090909,6.0,3.0,0,0.15055870426372128,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-22,58,0.7142857142857143,0.6714285714285715,30.0,22.0,0,0.22435748301640496,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-22,59,0.7272727272727273,0.787878787878788,28.0,14.0,0,0.24740304765849266,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-23,5,0.6666666666666666,0.4444444444444445,13.0,6.0,0,0.1869072203070361,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-23,6,0.6111111111111112,0.5694444444444444,13.0,3.0,0,0.19687106199095122,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-23,16,0.5294117647058824,0.4705882352941177,12.0,16.0,1,0.17645262214798654,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-23,17,0.18749999999999997,0.34375,11.0,6.0,0,0.14026664573917014,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-23,18,0.35294117647058826,0.5441176470588236,12.0,9.0,0,0.1705786844551853,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-23,19,0.7142857142857143,0.5357142857142857,9.0,1.0,0,0.20372634297226896,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-23,48,0.0,0.11111111111111112,4.0,2.0,0,0.11751855735168114,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-23,50,0.36363636363636365,0.3409090909090909,6.0,5.0,0,0.15055870426372128,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-23,58,0.6857142857142857,0.6642857142857144,30.0,28.0,0,0.2196370466277788,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-23,59,0.4848484848484849,0.7727272727272727,28.0,13.0,0,0.2159179299565055,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-26,5,0.5555555555555556,0.4305555555555556,13.0,8.0,0,0.17439125084400547,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-26,6,0.5,0.5694444444444444,13.0,9.0,0,0.18593385513733446,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-26,16,0.5882352941176471,0.4852941176470588,12.0,15.0,1,0.18371104696089033,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-26,17,0.18749999999999997,0.34375,11.0,8.0,0,0.14026664573917014,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-26,18,0.4705882352941177,0.5441176470588236,12.0,10.0,0,0.18004346097703344,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-26,19,0.5,0.5178571428571429,9.0,2.0,0,0.1793851989157133,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-26,48,0.11111111111111112,0.1388888888888889,4.0,2.0,0,0.12313856910197063,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-26,50,0.2727272727272727,0.2954545454545454,6.0,6.0,0,0.14117609084745397,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-26,58,0.6285714285714287,0.6642857142857144,30.0,25.0,0,0.21293097248817638,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-26,59,0.4848484848484849,0.7196969696969697,28.0,16.0,0,0.20679333723781218,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-27,5,0.5,0.4583333333333333,13.0,6.0,0,0.17247841282682022,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-27,6,0.5,0.5555555555555556,13.0,8.0,0,0.1841174636851008,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-27,16,0.4117647058823529,0.4852941176470588,12.0,17.0,1,0.16822761036996345,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-27,17,0.125,0.34375,11.0,8.0,0,0.1371668955125673,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-27,18,0.4117647058823529,0.5294117647058824,12.0,10.0,0,0.17333631047054365,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-27,19,0.4285714285714286,0.4821428571428572,9.0,3.0,0,0.16919844977513987,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-27,48,0.11111111111111112,0.1388888888888889,4.0,2.0,0,0.12313856910197063,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-27,50,0.2727272727272727,0.3181818181818181,6.0,7.0,1,0.14294197014112886,0.15000000000000002,0,Caso alto omitido,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-27,58,0.7428571428571429,0.6785714285714286,30.0,21.0,0,0.22923750767273693,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-27,59,0.4848484848484849,0.7272727272727273,28.0,13.0,0,0.20805369702164705,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-28,5,0.4444444444444445,0.4444444444444445,13.0,7.0,0,0.16636637038118957,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-28,6,0.3333333333333333,0.5555555555555556,13.0,7.0,0,0.17052516584498892,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-28,16,0.5882352941176471,0.5441176470588236,12.0,15.0,1,0.19109461248424053,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-28,17,0.25,0.35937499999999994,11.0,6.0,0,0.14499853907225477,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-28,18,0.4117647058823529,0.4705882352941177,12.0,10.0,0,0.16660557995234113,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-28,19,0.28571428571428575,0.4821428571428572,9.0,6.0,0,0.15889016902026154,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-28,48,0.22222222222222224,0.1388888888888889,4.0,1.0,0,0.12827785010475354,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-28,50,0.18181818181818182,0.2954545454545454,6.0,7.0,1,0.13624090795556645,0.15000000000000002,0,Caso alto omitido,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-28,58,0.7428571428571429,0.6214285714285713,30.0,22.0,0,0.21982694916555853,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-28,59,0.42424242424242425,0.6893939393939394,28.0,20.0,0,0.1962844459531499,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-29,5,0.5555555555555556,0.4583333333333333,13.0,6.0,0,0.17745660603061603,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-29,6,0.22222222222222224,0.5416666666666666,13.0,8.0,0,0.16146301790913134,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-29,16,0.8823529411764706,0.6176470588235294,12.0,10.0,0,0.23838409808149402,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-29,17,0.25,0.328125,11.0,7.0,0,0.14241937508920935,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-29,18,0.4705882352941177,0.4117647058823529,12.0,9.0,0,0.16509667156922514,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-29,19,0.28571428571428575,0.44642857142857145,9.0,6.0,0,0.15520703056537083,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-29,48,0.22222222222222224,0.1388888888888889,4.0,2.0,0,0.12827785010475354,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-29,50,0.2727272727272727,0.3409090909090909,6.0,6.0,0,0.14478368444050793,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-29,58,0.6285714285714287,0.6428571428571429,30.0,23.0,0,0.20954226332018694,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-29,59,0.42424242424242425,0.6439393939393939,28.0,27.0,0,0.18948523425320318,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-30,5,0.3333333333333333,0.4444444444444445,13.0,8.0,0,0.15815298512927103,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-30,6,0.16666666666666666,0.5416666666666666,13.0,8.0,0,0.1582083043008078,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-30,16,0.9411764705882354,0.5882352941176471,12.0,8.0,0,0.24248243532175998,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-30,17,0.37499999999999994,0.328125,11.0,8.0,0,0.1502506598155493,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-30,18,0.5294117647058824,0.4264705882352941,12.0,9.0,0,0.17160239453370812,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-30,19,0.07142857142857144,0.4107142857142857,9.0,6.0,0,0.14032265129668048,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-30,48,0.22222222222222224,0.1388888888888889,4.0,3.0,0,0.12827785010475354,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-30,50,0.45454545454545453,0.36363636363636365,6.0,4.0,0,0.15917948173616403,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-30,58,0.7999999999999999,0.6714285714285715,30.0,22.0,0,0.23570752854279625,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-10-30,59,0.393939393939394,0.6363636363636365,28.0,29.0,1,0.1858388516667541,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-02,5,0.4444444444444445,0.41666666666666663,13.0,6.0,0,0.1635019325488002,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-02,6,0.5,0.5694444444444444,13.0,3.0,0,0.18593385513733446,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-02,16,0.8823529411764706,0.5735294117647058,12.0,10.0,0,0.231273504422388,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-02,17,0.5,0.328125,11.0,6.0,0,0.15958959025901306,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-02,18,0.5882352941176471,0.4264705882352941,12.0,9.0,0,0.17700304610369882,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-02,19,0.14285714285714288,0.37500000000000006,9.0,6.0,0,0.14058592630356087,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-02,48,0.22222222222222224,0.16666666666666666,4.0,2.0,0,0.1298360944751551,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-02,50,0.5454545454545454,0.36363636363636365,6.0,4.0,0,0.16668460423315867,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-02,58,0.7142857142857143,0.6571428571428571,30.0,24.0,0,0.221982956170263,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-02,59,0.4848484848484849,0.6439393939393939,28.0,25.0,0,0.19494518668661853,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-03,5,0.3333333333333333,0.40277777777777773,13.0,9.0,0,0.1540774862594131,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-03,6,0.4444444444444445,0.5416666666666666,13.0,4.0,0,0.17750429260926168,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-03,16,1.0,0.5735294117647058,12.0,7.0,0,0.24951885626738607,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-03,17,0.5,0.328125,11.0,6.0,0,0.15958959025901306,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-03,18,0.5882352941176471,0.4264705882352941,12.0,10.0,0,0.17700304610369882,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-03,19,0.2142857142857143,0.35714285714285715,9.0,6.0,0,0.14279926410666763,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-03,48,0.22222222222222224,0.16666666666666666,4.0,2.0,0,0.1298360944751551,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-03,50,0.6363636363636362,0.3409090909090909,6.0,5.0,0,0.17291396778648216,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-03,58,0.6,0.65,30.0,22.0,0,0.20750055661350195,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-03,59,0.393939393939394,0.6136363636363636,28.0,30.0,1,0.1826842389742259,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-04,5,0.38888888888888884,0.40277777777777773,13.0,10.0,0,0.15794354508690167,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-04,6,0.38888888888888884,0.513888888888889,13.0,8.0,0,0.16971556348607209,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-04,16,0.8823529411764706,0.5735294117647058,12.0,8.0,0,0.231273504422388,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-04,17,0.37499999999999994,0.3125,11.0,6.0,0,0.1489592604248051,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-04,18,0.5882352941176471,0.3970588235294118,12.0,12.0,0,0.17388927553991734,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-04,19,0.4285714285714286,0.35714285714285715,9.0,2.0,0,0.15660841580697102,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-04,48,0.11111111111111112,0.16666666666666666,4.0,2.0,0,0.12464331090627084,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-04,50,0.6363636363636362,0.3409090909090909,6.0,6.0,0,0.17291396778648216,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-04,58,0.6285714285714287,0.6642857142857144,30.0,26.0,0,0.21293097248817638,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-04,59,0.6060606060606061,0.6515151515151515,28.0,25.0,0,0.20839804747989424,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-05,5,0.3333333333333333,0.38888888888888884,13.0,10.0,0,0.15278308021171902,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-05,6,0.4444444444444445,0.5,13.0,9.0,0,0.1725123018394164,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-05,16,0.5882352941176471,0.5882352941176471,12.0,10.0,0,0.19710231403933332,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-05,17,0.43749999999999994,0.328125,11.0,7.0,0,0.15472119318380756,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-05,18,0.5294117647058824,0.3970588235294118,12.0,14.0,1,0.16856417125226683,0.15000000000000002,1,Alerta acertada,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-05,19,0.4285714285714286,0.3392857142857143,9.0,4.0,0,0.15502358894914933,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-05,48,0.22222222222222224,0.16666666666666666,4.0,2.0,0,0.1298360944751551,0.15000000000000002,0,"Sin alerta, consumo normal",Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-05,50,0.5454545454545454,0.36363636363636365,6.0,6.0,0,0.16668460423315867,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-05,58,0.6571428571428571,0.6571428571428571,30.0,25.0,0,0.21507240881240147,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
+2026-11-05,59,0.8181818181818182,0.6893939393939394,28.0,20.0,0,0.24144830547373133,0.15000000000000002,1,Falsa alerta,Naive Bayes gaussiano sin balanceo,Demanda simulada - periodo de prueba
