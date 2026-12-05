@@ -1,25 +1,34 @@
-# Inventario WOM · Optimización EOQ
+# Bodega WOM · Entrega de semana 9
 
-Prototipo académico para consultar 110 registros de herramientas y elementos de protección personal (EPP) y evaluar la reposición de 10 artículos de consumo. El modelo EOQ calcula la cantidad económica por pedido. El punto de reorden indica cuándo revisar una reposición.
+Panel local de inventario, entregas por técnico y alertas de consumo a cinco días. Incluye el modelo Naive Bayes y la explicación de cada predicción.
 
-## Ejecutar en Windows
+## Abrir la aplicación en Windows
 
-Abre la carpeta Proyecto_WOM en Visual Studio Code. En la carpeta principal deben estar `app.py`, `leer_inventario.py` y `WOM_optimizacion_EOQ.ipynb`. Ejecuta los comandos desde la terminal PowerShell de esa carpeta.
+1. Instala Python 3.12 con el lanzador de Windows si es tu primera instalación. Clona el repositorio o descarga y extrae el ZIP completo.
+2. Haz doble clic en **BodegaWOM.exe** (Windows x64). El lanzador abre **Abrir_bodega.cmd** en la carpeta del proyecto. También puedes abrir ese archivo CMD directamente.
+3. La primera ejecución reutiliza el entorno local `.venv-1` o `.venv`, o crea uno nuevo. Necesita internet para instalar las dependencias que falten. La consola solicitará crear la primera cuenta y confirmar su contraseña. Al escribir la contraseña, la consola oculta los caracteres.
+4. En el navegador escribe tu usuario y contraseña y pulsa **Ingresar**. El botón **Cerrar sesión** devuelve el panel a la pantalla de acceso. Para detener el servidor, usa **Ctrl+C** en la consola.
 
-Si preparas el proyecto por primera vez, crea el entorno e instala las dependencias.
+### Una cuenta por persona
 
-```powershell
-py -m venv .venv
-.\.venv\Scripts\python.exe -m pip install pandas numpy matplotlib ipykernel streamlit
-```
+Desde el mismo perfil de Windows que ejecuta el panel, abre **Crear_otro_usuario.cmd** una vez por persona. Ingresa un nombre único de 3 a 40 caracteres (letras sin tilde, números, punto, guion o guion bajo) y una contraseña de al menos 12 caracteres. Un usuario existente conserva su contraseña si intentas registrarlo de nuevo. Dos navegadores o ventanas privadas pueden mantener sesiones independientes en la misma instancia.
 
-Para generar los datos, abre el notebook en VS Code, elige el kernel de `.venv` y ejecuta todas las celdas. La aplicación lee `catalogo_precios_referenciales.csv` y `comparacion_politicas_SIMULADA.csv` desde `resultados_eoq_wom`. Si ya tienes el entorno y esos archivos, inicia directamente la aplicación.
+Las cuentas usan la base local de la versión anterior en `%LOCALAPPDATA%\WOMPanel\cuentas.sqlite3`. Todas acceden a la misma bodega. En otro perfil de Windows o en otro equipo, el panel usa la base de esa instalación. El ejecutable inicia el servicio en `127.0.0.1`. Los movimientos de técnicos se conservan por navegador y se pueden exportar a CSV.
 
-```powershell
-.\.venv\Scripts\python.exe -m streamlit run app.py
-```
+### Datos y demostración
 
-Abre la dirección **Local URL** que aparece en la terminal. Para detener la aplicación presiona **Ctrl + C**. También puedes usar el menú de consola ejecutando `.\.venv\Scripts\python.exe .\leer_inventario.py`.
+El repositorio público contiene el catálogo del piloto, el modelo y la serie diaria simulada. En **Predicción a 5 días**, selecciona el ID 6 y la fecha 02/09/2026. Deben aparecer un puntaje de 18,95 % y un umbral del 15 %. Al comparar con el resultado posterior aparecen ocho unidades y una falsa alerta.
+
+**Técnicos y entregas** muestra técnicos identificados por código. **Tendencias** y **Alertas mensuales** usan cantidades ficticias cuando la instalación no tiene el archivo de bodega. Para recuperar tus datos desde el paquete anterior, copia estos dos archivos en tu instalación local. Git los excluye.
+
+| Archivo del paquete anterior | Destino junto al ejecutable |
+|---|---|
+| `datos_locales/entregas_2026.csv` | `datos_locales/entregas_2026.csv` |
+| `Tecnicos_y_entregas.html` | `datos_locales/Tecnicos_y_entregas.html` |
+
+El modelo y sus parámetros están en `motor_cinco.py` y `modelo_cinco.json`. La navegación y las vistas están en `centro.py`, `vista_cinco.py`, `tendencias.py` y `catalogo_wom.py`. Para ejecutar con un entorno ya activado, usa `python -m pip install -r requirements-panel.txt`, luego `python acceso.py` y `python -m streamlit run app.py --server.address 127.0.0.1`.
+
+## Experimentos de reposición y aprendizaje automático
 
 ## Funciones de la aplicación
 

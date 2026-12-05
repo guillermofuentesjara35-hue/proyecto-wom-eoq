@@ -5,3 +5,9 @@ __pycache__/
 .agents/
 .claude/
 historial_reposicion*.csv
+
+.venv-1/
+datos_locales/
+Tecnicos_y_entregas.html
+*.sqlite3
+*.sqlite3-*
